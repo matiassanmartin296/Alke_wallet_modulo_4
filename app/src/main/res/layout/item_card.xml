@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="200dp"
+    android:layout_margin="16dp"
+    tools:ignore="ExtraText">
+
+    <!-- Fondo de la tarjeta -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/todo"
+        android:scaleType="centerCrop"
+        android:src="@drawable/card"
+        tools:ignore="ImageContrastCheck" />
+
+    <!-- Saldo -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="#80FFFFFF"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="$ 67,666.69"
+            android:textColor="@color/black"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="130dp"
+            android:layout_height="match_parent"
+            android:text="@string/saldo_total"
+            android:textSize="22sp" />
+
+    </LinearLayout>
+
+    <!-- Chip -->
+    <ImageView
+        android:layout_width="40dp"
+        android:layout_height="30dp"
+        android:layout_margin="16dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/sim" />
+
+    <!-- Logo VISA -->
+
+    <!-- Número de tarjeta -->
+    <ImageView
+        android:layout_width="60dp"
+        android:layout_height="40dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="16dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/visa" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center|start"
+        android:layout_marginStart="24dp"
+        android:text="@string/_1234_5679_6967_4209"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Fecha -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center|end"
+        android:layout_marginEnd="24dp"
+        android:text="@string/_03_07"
+        android:textColor="@android:color/white"
+        android:textSize="14sp" />
+
+    <!-- Contenedor de balance -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="57dp"
+        android:layout_gravity="bottom"
+        android:background="#80C1C0C0">
+
+    </LinearLayout>
+
+
+
+    </FrameLayout>

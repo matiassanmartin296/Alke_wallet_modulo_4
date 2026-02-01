@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="main" type="id" />
+    <item name="view_expenses" type="id" />
+    <item name="btn_create_account" type="id" />
+    <item name="btn_register" type="id" />
+    <item name="et_name" type="id" />
+    <item name="btn_send" type="id" />
+    <item name="btn_request" type="id" />
+    <item name="img_profile" type="id" />
+</resources>

@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Alke wallet</string>
+    <string name="logo">logo</string>
+    <string name="todo">TODO</string>
+    <string name="_1234_5679_6967_4209">1234 5679 6967 4209</string>
+    <string name="_03_07">03/07</string>
+    <string name="_67_666_69">$ 67.666,69</string>
+    <string name="_0_00">$ 0.00</string>
+    <string name="fecha_y_hora">Fecha y hora</string>
+    <string name="nombre_del_gasto">Nombre del Gasto</string>
+    <string name="icono_de_restaurant">Icono de restaurant</string>
+    <string name="gasto">Gasto</string>
+    <string name="fecha">Fecha</string>
+    <string name="_0">$0</string>
+    <string name="contrase_a">Contraseña</string>
+    <string name="email">Email</string>
+    <string name="ingresar">Ingresar</string>
+    <string name="iniciar_sesi_n">Iniciar Sesión</string>
+    <string name="crear_cuenta">Crear cuenta</string>
+    <string name="apellidos">Apellidos</string>
+    <string name="registrarse">Registrarse</string>
+    <string name="correo_electr_nico">Correo electrónico</string>
+    <string name="nombre_completo">Nombre completo</string>
+    <string name="ingresar_dinero">Ingresar dinero</string>
+    <string name="saldo">Saldo</string>
+    <string name="inicio">Inicio</string>
+    <string name="enviar_dinero">Enviar dinero</string>
+    <string name="acciones_r_pidas">Acciones rápidas</string>
+    <string name="transacciones_recientes">Transacciones recientes</string>
+    <string name="saldo_total">Saldo total</string>
+</resources>
